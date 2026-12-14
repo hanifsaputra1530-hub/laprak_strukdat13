@@ -1154,7 +1154,7 @@ Berkas `main.cpp` digunakan untuk menguji fungsi-fungsi circular list dengan dat
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](ss-ungguided1.png)
+![Screenshot Output Unguided 1_1](https://github.com/hanifsaputra1530-hub/laprak_strukdat13/blob/main/Screenshot%202026-12-15%20013211.png)
 
 ## Kesimpulan
 Dari praktikum Modul 13, saya memahami bahwa multi linked list cocok untuk data berjenjang, misalnya kategori makanan yang memiliki daftar menu, karena setiap parent punya list anak sendiri. Operasi insert, delete, cari, dan update pada parent maupun child dapat berjalan benar selama pointer `next` dan `prev` diatur dengan teliti, dan ketika parent dihapus, anak-anaknya juga harus ikut dihapus. Pada circular linked list, node terakhir terhubung ke node pertama, sehingga setiap insert dan delete wajib menjaga sambungan tersebut agar lingkaran tidak putus. Hasil unguided pun sesuai harapan: data mahasiswa tampil berurutan dari NIM 01 sampai 08 setelah dimasukkan dengan insert first, last, dan after.
